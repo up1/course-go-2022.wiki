@@ -48,9 +48,16 @@ $go tool cover -func=coverage.out
 $go tool cover -html=coverage.out
 ```
 
+## Struct :: [field alignment](https://pkg.go.dev/golang.org/x/tools/go/analysis/passes/fieldalignment)
+```
+$go install golang.org/x/tools/go/analysis/passes/fieldalignment/cmd/fieldalignment@latest
+$fieldalignment -fix <package or filename>
+```
+
 
 
 ## Reference Websites
 * https://www.somkiat.cc/go-test-coverage/
 * https://www.somkiat.cc/golang-go-tool-and-command-line/
 * https://www.somkiat.cc/update-go-workspace-in-go-1-18/
+* https://www.somkiat.cc/go-struct-field-alignment/
