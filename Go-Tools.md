@@ -1,3 +1,15 @@
+## Run and build
+```
+$go run main.go
+
+$go build -o output main.go
+```
+
+## Formatting code
+```
+$go fmt
+```
+
 ## Module and Workspace
 Create a module
 ```
