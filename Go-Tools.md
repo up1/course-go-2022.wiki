@@ -1,3 +1,21 @@
+## Module and Workspace
+Create a module
+```
+$mkdir module_a
+$cd module_a
+$go mod init module_a
+$go mod tidy
+```
+
+Create a workspace with module
+```
+$go work init ./module_a
+```
+Add other module
+```
+$go work use ./module_a
+```
+
 ## Documentation
 ```
 $go install golang.org/x/tools/cmd/godoc@latest
@@ -23,3 +41,4 @@ $go tool cover -html=coverage.out
 ## Reference Websites
 * https://www.somkiat.cc/go-test-coverage/
 * https://www.somkiat.cc/golang-go-tool-and-command-line/
+* https://www.somkiat.cc/update-go-workspace-in-go-1-18/
