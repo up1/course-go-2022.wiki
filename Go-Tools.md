@@ -48,6 +48,11 @@ $go tool cover -func=coverage.out
 $go tool cover -html=coverage.out
 ```
 
+Benchmark
+```
+$go test -bench=.
+```
+
 ## Struct :: [field alignment](https://pkg.go.dev/golang.org/x/tools/go/analysis/passes/fieldalignment)
 ```
 $go install golang.org/x/tools/go/analysis/passes/fieldalignment/cmd/fieldalignment@latest
